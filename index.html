@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nyavodha | Workspace Dashboard</title>
+
+  <style>
+    :root {
+      --bg-primary: #0b1220;
+      --bg-secondary: #111a2e;
+      --accent: #9fb4ff;
+      --text-primary: #ffffff;
+      --text-muted: #a7b0c0;
+      --card-bg: rgba(255, 255, 255, 0.06);
+      --card-border: rgba(255, 255, 255, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      background:
+        radial-gradient(circle at top right, rgba(159, 180, 255, 0.12), transparent 40%),
+        linear-gradient(160deg, var(--bg-primary), var(--bg-secondary));
+      color: var(--text-primary);
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      padding: 24px 40px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo img {
+      width: 100px;
+      height: 100px;
+    }
+
+    .logo span {
+      font-size: 18px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 24px;
+    }
+
+    h1 {
+      font-size: 56px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      max-width: 720px;
+      font-size: 18px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .welcome {
+      font-size: 15px;
+      color: var(--accent);
+      margin-bottom: 48px;
+    }
+
+    .workspace-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 900px;
+    }
+
+    .workspace-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 22px;
+      text-align: left;
+      text-decoration: none;
+      color: var(--text-primary);
+      transition: all 0.25s ease;
+      backdrop-filter: blur(6px);
+    }
+
+    .workspace-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 12px 40px rgba(159, 180, 255, 0.15);
+    }
+
+    .workspace-card h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+
+    .workspace-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    footer {
+      padding: 18px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="Nyavodha Logo" />
+      <span>NYAVODHA</span>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <h1>NYAVODHA</h1>
+
+    <p class="subtitle">
+      We help law firms and legal professionals manage, structure, and
+      understand complex legal data using AI-driven systems built for accuracy,
+      scale, and confidentiality.
+    </p>
+
+    <div class="welcome">
+      Welcome back. Choose your workspace to continue.
+    </div>
+
+    <div class="workspace-grid">
+
+      <a href="https://nyavodha.com" target="_blank" class="workspace-card">
+        <h3>Nyavodha Website</h3>
+        <p>Company overview and public presence</p>
+      </a>
+
+      <a href="https://www.figma.com/board/8oyfNQoXMN329UsjP0pIMp/Discussion-board?node-id=0-1&p=f&t=mD7092qwVx8LnnAa-0"
+         target="_blank" class="workspace-card">
+        <h3>Discussion Board</h3>
+        <p>Ideas, planning, and internal discussions</p>
+      </a>
+
+      <a href="https://mega.nz/fm/9vADBBQA" target="_blank" class="workspace-card">
+        <h3>File Storage</h3>
+        <p>Centralized file and asset storage</p>
+      </a>
+
+      <a href="https://www.notion.so/bac2cc84abc04e299b6cbf3c44243236"
+         target="_blank" class="workspace-card">
+        <h3>Work Management</h3>
+        <p>Tasks, projects, and workflows</p>
+      </a>
+
+      <a href="https://www.icloud.com/mail/" target="_blank" class="workspace-card">
+        <h3>Mail</h3>
+        <p>Official Nyavodha email access</p>
+      </a>
+
+      <a href="https://word.cloud.microsoft/?wdOrigin=OFFICECOM-WEB.APPBAR%2CAPPHOME-WEB.UNAUTH"
+         target="_blank" class="workspace-card">
+        <h3>Documents</h3>
+        <p>Create and manage documents</p>
+      </a>
+
+    </div>
+  </main>
+
+  <footer>
+    © Nyavodha — Internal Workspace Dashboard
+  </footer>
+
+</body>
+</html>
